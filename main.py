@@ -1,0 +1,7 @@
+print(".....age in days calculator....")
+age_years = input("enter your age in years :")
+age_years = int(age_years)
+age_days = 365 * (age_years)
+print(f"you have live {age_days}  days")
+age_hours = 24 * int(age_days)
+print(f"you have live {age_hours} hour")
